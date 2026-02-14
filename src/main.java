@@ -4,31 +4,33 @@ public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
+        int kacsayi = 0;
+        int kackeredondugu, girilensayilar, enbuyuksayi=0, enkucuksayi=0, soutsayisi = 1;
 
-                System.out.print("ilk degeri giriniz : ");
-                int a = input.nextInt();
+        System.out.print("Kac tane sayi gireceksiniz :");
+        kackeredondugu = input.nextInt();
 
-                System.out.print("ikinci degeri giriniz : ");
-                int b = input.nextInt();
+        while (kacsayi < kackeredondugu) {
+            System.out.print(soutsayisi+"." + "sayiyi giriniz :");
+            girilensayilar = input.nextInt();
+            soutsayisi++;
 
-                int ilksayi = a;
-                int ikincisayi = b;
+            if (kacsayi == 0) {
+                enbuyuksayi = girilensayilar;
+                enkucuksayi = girilensayilar;
+            } else {
 
-                while (b != 0) {
-                    int gecici = b;
-                    b = a % b;
-                    a = gecici;
+                if (girilensayilar > enbuyuksayi) {
+                    enbuyuksayi = girilensayilar;
                 }
-
-                int ebob = a;
-                int ekok = (ilksayi * ikincisayi) / ebob;
-
-                System.out.println("EBOB : " + ebob);
-                System.out.println("EKOK : " + ekok);
-
-
-
-
+                if (girilensayilar < enkucuksayi) {
+                    enkucuksayi = girilensayilar;
+                }
+            }
+            kacsayi++;
+        }
+        System.out.println(enbuyuksayi);
+        System.out.println(enkucuksayi);
 
 
 
