@@ -4,33 +4,20 @@ public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        int kacsayi = 0;
-        int kackeredondugu, girilensayilar, enbuyuksayi=0, enkucuksayi=0, soutsayisi = 1;
+        System.out.print("bir sayi giriniz :");
+        int birsayi = input.nextInt();
+        int dongu = 1, toplam = 0;
 
-        System.out.print("Kac tane sayi gireceksiniz :");
-        kackeredondugu = input.nextInt();
-
-        while (kacsayi < kackeredondugu) {
-            System.out.print(soutsayisi+"." + "sayiyi giriniz :");
-            girilensayilar = input.nextInt();
-            soutsayisi++;
-
-            if (kacsayi == 0) {
-                enbuyuksayi = girilensayilar;
-                enkucuksayi = girilensayilar;
-            } else {
-
-                if (girilensayilar > enbuyuksayi) {
-                    enbuyuksayi = girilensayilar;
-                }
-                if (girilensayilar < enkucuksayi) {
-                    enkucuksayi = girilensayilar;
-                }
+        while (dongu <= birsayi/2) {
+            if (birsayi % dongu == 0) {
+                toplam += dongu;
             }
-            kacsayi++;
+            dongu++;
+        } if (toplam == birsayi) {
+            System.out.println("girdginiz sayi bir mukemmel sayidir");
+        } else {
+            System.out.println("girdginiz sayi mukemmel sayi degildir");
         }
-        System.out.println(enbuyuksayi);
-        System.out.println(enkucuksayi);
 
 
 
