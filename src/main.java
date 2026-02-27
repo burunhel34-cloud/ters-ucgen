@@ -4,22 +4,16 @@ public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("bir sayi giriniz :");
-        int birsayi = input.nextInt();
-        int dongu = 1, toplam = 0;
+        int satir, yildiz;
 
-        while (dongu <= birsayi/2) {
-            if (birsayi % dongu == 0) {
-                toplam += dongu;
+        System.out.print("basamak sayisini belirleyiniz :");
+        int basamak = input.nextInt();
+
+        for (int i = basamak; i >= 1; i-- ) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("*");
             }
-            dongu++;
-        } if (toplam == birsayi) {
-            System.out.println("girdginiz sayi bir mukemmel sayidir");
-        } else {
-            System.out.println("girdginiz sayi mukemmel sayi degildir");
+            System.out.println();
         }
-
-
-
     }
 }
