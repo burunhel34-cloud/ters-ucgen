@@ -3,6 +3,8 @@ Bu proje, kullanıcının girdiği basamak sayısına göre yıldız (*) karakte
 
 ## Ornek Calisma
 Basamak sayisi giriniz: 5  
+
+```
 *****
 ****
 ***
